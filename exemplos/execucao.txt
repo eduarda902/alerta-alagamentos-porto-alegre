@@ -1,0 +1,350 @@
+========================================
+SISTEMA DE ALERTA DE ALAGAMENTOS - PORTO ALEGRE/RS
+Seja bem-vindo ao sistema!
+
+Este programa permite monitorar o volume de chuvas e o nivel da agua em diferentes regioes, classificando o risco de alagamentos.
+
+COMO UTILIZAR O SISTEMA:
+1. Selecione um bairro de Porto Alegre na lista.
+2. Informe a chuva acumulada nas ultimas 24 horas, em milimetros (mm).
+3. Informe o nivel da agua em porcentagem (%).
+4. O sistema calculara automaticamente o risco de alagamento.
+
+5. Consulte ou atualize os dados. Cada medicao e salva automaticamente.
+ATENCAO: Simulacao didatica. Nao substitui os alertas oficiais.
+========================================
+
+=== CADASTRO DE BAIRRO ===
+01 - Aberta dos Morros
+02 - Agronomia
+03 - Anchieta
+04 - Arquipelago
+05 - Auxiliadora
+06 - Azenha
+07 - Bela Vista
+08 - Belem Novo
+09 - Belem Velho
+10 - Boa Vista
+11 - Boa Vista do Sul
+12 - Bom Fim
+13 - Bom Jesus
+14 - Camaqua
+15 - Campo Novo
+16 - Cascata
+17 - Cavalhada
+18 - Centro Historico
+19 - Chacara das Pedras
+20 - Chapeu do Sol
+21 - Cidade Baixa
+22 - Coronel Aparicio Borges
+23 - Costa e Silva
+24 - Cristal
+25 - Cristo Redentor
+26 - Espirito Santo
+27 - Extrema
+28 - Farrapos
+29 - Farroupilha
+30 - Floresta
+31 - Gloria
+32 - Guaruja
+33 - Higienopolis
+34 - Hipica
+35 - Humaita
+36 - Independencia
+37 - Ipanema
+38 - Jardim Botanico
+39 - Jardim Carvalho
+40 - Jardim do Salso
+41 - Jardim Europa
+42 - Jardim Floresta
+43 - Jardim Isabel
+44 - Jardim Itu
+45 - Jardim Leopoldina
+46 - Jardim Lindoia
+47 - Jardim Sabara
+48 - Jardim Sao Pedro
+49 - Lageado
+50 - Lami
+51 - Lomba do Pinheiro
+52 - Mario Quintana
+53 - Medianeira
+54 - Menino Deus
+55 - Moinhos de Vento
+56 - Montserrat
+57 - Morro Santana
+58 - Navegantes
+59 - Nonoai
+60 - Parque Santa Fe
+61 - Partenon
+62 - Passo da Areia
+63 - Passo das Pedras
+64 - Pedra Redonda
+65 - Petropolis
+66 - Pitinga
+67 - Ponta Grossa
+68 - Praia de Belas
+69 - Restinga
+70 - Rio Branco
+71 - Rubem Berta
+72 - Santa Cecilia
+73 - Santa Maria Goretti
+74 - Santa Rosa de Lima
+75 - Santa Tereza
+76 - Santana
+77 - Santo Antonio
+78 - Sao Caetano
+79 - Sao Geraldo
+80 - Sao Joao
+81 - Sao Jose
+82 - Sao Sebastiao
+83 - Sarandi
+84 - Serraria
+85 - Setimo Ceu
+86 - Teresopolis
+87 - Tres Figueiras
+88 - Tristeza
+89 - Vila Assuncao
+90 - Vila Conceicao
+91 - Vila Ipiranga
+92 - Vila Jardim
+93 - Vila Joao Pessoa
+94 - Vila Nova
+Digite o numero do bairro (1 a 94; 0 para voltar): Bairro selecionado: Humaita
+Informe a chuva acumulada em 24 horas, em milimetros.
+Exemplo: 45,5 (digite apenas o numero).
+Chuva (mm): Informe o nivel da agua em porcentagem do limite local.
+0 = nivel zero; 50 = metade do limite; 100 = limite de transbordamento.
+Acima de 100 = limite ultrapassado. Exemplo: 60 (sem o sinal %).
+Nivel da agua (%): Bairro cadastrado com sucesso!
+Risco calculado: ALTO
+Simulacao: reforcar o monitoramento e consultar alertas oficiais.
+Dados salvos automaticamente!
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): 
+=== CADASTRO DE BAIRRO ===
+01 - Aberta dos Morros
+02 - Agronomia
+03 - Anchieta
+04 - Arquipelago
+05 - Auxiliadora
+06 - Azenha
+07 - Bela Vista
+08 - Belem Novo
+09 - Belem Velho
+10 - Boa Vista
+11 - Boa Vista do Sul
+12 - Bom Fim
+13 - Bom Jesus
+14 - Camaqua
+15 - Campo Novo
+16 - Cascata
+17 - Cavalhada
+18 - Centro Historico
+19 - Chacara das Pedras
+20 - Chapeu do Sol
+21 - Cidade Baixa
+22 - Coronel Aparicio Borges
+23 - Costa e Silva
+24 - Cristal
+25 - Cristo Redentor
+26 - Espirito Santo
+27 - Extrema
+28 - Farrapos
+29 - Farroupilha
+30 - Floresta
+31 - Gloria
+32 - Guaruja
+33 - Higienopolis
+34 - Hipica
+35 - Humaita
+36 - Independencia
+37 - Ipanema
+38 - Jardim Botanico
+39 - Jardim Carvalho
+40 - Jardim do Salso
+41 - Jardim Europa
+42 - Jardim Floresta
+43 - Jardim Isabel
+44 - Jardim Itu
+45 - Jardim Leopoldina
+46 - Jardim Lindoia
+47 - Jardim Sabara
+48 - Jardim Sao Pedro
+49 - Lageado
+50 - Lami
+51 - Lomba do Pinheiro
+52 - Mario Quintana
+53 - Medianeira
+54 - Menino Deus
+55 - Moinhos de Vento
+56 - Montserrat
+57 - Morro Santana
+58 - Navegantes
+59 - Nonoai
+60 - Parque Santa Fe
+61 - Partenon
+62 - Passo da Areia
+63 - Passo das Pedras
+64 - Pedra Redonda
+65 - Petropolis
+66 - Pitinga
+67 - Ponta Grossa
+68 - Praia de Belas
+69 - Restinga
+70 - Rio Branco
+71 - Rubem Berta
+72 - Santa Cecilia
+73 - Santa Maria Goretti
+74 - Santa Rosa de Lima
+75 - Santa Tereza
+76 - Santana
+77 - Santo Antonio
+78 - Sao Caetano
+79 - Sao Geraldo
+80 - Sao Joao
+81 - Sao Jose
+82 - Sao Sebastiao
+83 - Sarandi
+84 - Serraria
+85 - Setimo Ceu
+86 - Teresopolis
+87 - Tres Figueiras
+88 - Tristeza
+89 - Vila Assuncao
+90 - Vila Conceicao
+91 - Vila Ipiranga
+92 - Vila Jardim
+93 - Vila Joao Pessoa
+94 - Vila Nova
+Digite o numero do bairro (1 a 94; 0 para voltar): Bairro selecionado: Sarandi
+Informe a chuva acumulada em 24 horas, em milimetros.
+Exemplo: 45,5 (digite apenas o numero).
+Chuva (mm): Informe o nivel da agua em porcentagem do limite local.
+0 = nivel zero; 50 = metade do limite; 100 = limite de transbordamento.
+Acima de 100 = limite ultrapassado. Exemplo: 60 (sem o sinal %).
+Nivel da agua (%): Bairro cadastrado com sucesso!
+Risco calculado: CRITICO
+Simulacao: consultar alertas oficiais e evitar areas alagadas.
+Dados salvos automaticamente!
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): 1 - Humaita
+2 - Sarandi
+Numero na lista de bairros monitorados (1 a 2): Informe a chuva acumulada em 24 horas, em milimetros.
+Exemplo: 45,5 (digite apenas o numero).
+Chuva (mm): Chuva atualizada!
+Risco calculado: ALTO
+Simulacao: reforcar o monitoramento e consultar alertas oficiais.
+Dados salvos automaticamente!
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): 1 - Humaita
+2 - Sarandi
+Numero na lista de bairros monitorados (1 a 2): Informe o nivel da agua em porcentagem do limite local.
+0 = nivel zero; 50 = metade do limite; 100 = limite de transbordamento.
+Acima de 100 = limite ultrapassado. Exemplo: 60 (sem o sinal %).
+Nivel da agua (%): Nivel atualizado!
+Risco calculado: BAIXO
+Simulacao: manter o monitoramento. Risco baixo nao garante seguranca.
+Dados salvos automaticamente!
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): 1 - Humaita | chuva: 15.0 mm | nivel: 20.0% | risco: BAIXO
+    Codigo: 35 | Registro (UTC): 2026-12-02T13:50:12Z
+2 - Sarandi | chuva: 120.0 mm | nivel: 95.0% | risco: CRITICO
+    Codigo: 83 | Registro (UTC): 2026-12-02T13:50:12Z
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): RELATORIO DE ALAGAMENTOS - PORTO ALEGRE/RS - SIMULACAO DIDATICA
+Total: 2
+1 - Humaita | chuva: 15.0 mm | nivel: 20.0% | risco: BAIXO
+    Codigo: 35 | Registro (UTC): 2026-12-02T13:50:12Z
+2 - Sarandi | chuva: 120.0 mm | nivel: 95.0% | risco: CRITICO
+    Codigo: 83 | Registro (UTC): 2026-12-02T13:50:12Z
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): 35;Humaita;85;80;2026-12-02T13:50:12Z;ALTO
+83;Sarandi;120;95;2026-12-02T13:50:12Z;CRITICO
+35;Humaita;15;80;2026-12-02T13:50:12Z;ALTO
+35;Humaita;15;20;2026-12-02T13:50:12Z;BAIXO
+
+=== MENU PRINCIPAL ===
+Simulacao didatica - nao emite alertas reais.
+1 - Cadastrar bairro
+2 - Registrar chuva
+3 - Registrar nivel da agua
+4 - Avaliar risco
+5 - Listar regioes
+6 - Salvar relatorio
+7 - Ler relatorio salvo
+8 - Ajuda
+9 - Consultar historico
+0 - Sair
+Opcao (0 a 9): Programa encerrado.
